@@ -1,7 +1,0 @@
-#!/bin/sh
-
-# panda - Jump into the panda onion
-
-TARGET="${1:-core}"
-
-cd "$HOME/dev/p2panda/p2panda/p2panda-$TARGET"

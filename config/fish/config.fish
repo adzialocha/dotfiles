@@ -23,6 +23,11 @@ if status is-login; and status is-interactive; and test "$XDG_VTNR" = 1; and not
   exec niri-session
 end
 
+function panda
+  set -q argv[1]; or set argv core
+  cd $HOME/dev/p2panda/p2panda/p2panda-$argv[1]
+end
+
 function git_current_branch
   git branch --show-current
 end
