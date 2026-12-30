@@ -2,4 +2,4 @@
 
 # nightlight - Start wlsunset or switch between neutral, warm and automatic
 
-pkill -USR1 -x wlsunset || exec wlsunset -l 52.52 -L 13.40 -t 3500
+pkill -USR1 -x wlsunset || exec wlsunset -l 52.52 -L 13.40 -t 3500 >/dev/null 2>&1
