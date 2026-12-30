@@ -14,11 +14,11 @@ This repository organizes more fine-grained configurations for dedicated machine
 * [`alacritty`](https://github.com/alacritty/alacritty) Fast, cross-platform, OpenGL terminal emulator
 * [`fd`](https://github.com/sharkdp/fd) Simple, fast and user-friendly alternative to `find`
 * [`fzf`](https://github.com/junegunn/fzf) General-purpose command-line fuzzy finder
-* [`i3`](https://github.com/i3/i3) Tiling window manager
+* [`niri`](https://github.com/niri-wm/niri) A scrollable-tiling Wayland compositor
 * [`neovim`](https://github.com/neovim/neovim) Vim text editor fork
 * [`packer`](https://github.com/wbthomason/packer.nvim) Plugin mananger for Neovim
 * [`rg`](https://github.com/BurntSushi/ripgrep) ripgrep is a line-oriented search tool that recursively searches the current directory for a regex pattern
-* [`rofi`](https://github.com/davatorium/rofi) Window switcher, application launcher and `dmenu` replacement
+* [`fuzzel`](https://codeberg.org/dnkl/fuzzel) App launcher and fuzzy finder for Wayland, inspired by rofi and dmenu
 
 ## Development environments
 

@@ -1,0 +1,31 @@
+#!/bin/sh
+
+# Run a command in a sandbox so it can only see the current directory
+
+case "$PWD/" in "$HOME"/dev/?*) ;; *) echo "only works inside ~/dev" >&2; exit 1;; esac
+
+FAKEHOME="$HOME/.local/share/sandbox-home"
+mkdir -p "$FAKEHOME"
+
+exec bwrap \
+  --unshare-all \
+  --die-with-parent \
+  --share-net \
+  --ro-bind /usr /usr \
+  --ro-bind /etc /etc \
+  --symlink usr/bin /bin \
+  --symlink usr/bin /sbin \
+  --symlink usr/lib /lib \
+  --symlink usr/lib /lib64 \
+  --ro-bind-try /run/systemd/resolve /run/systemd/resolve \
+  --proc /proc --dev /dev \
+  --tmpfs /tmp \
+  --bind "$FAKEHOME" "$HOME" \
+  --bind "$PWD" "$PWD" \
+  --ro-bind-try "$PWD/.git" "$PWD/.git" \
+  --clearenv \
+  --setenv HOME "$HOME" \
+  --setenv TERM "$TERM" \
+  --setenv PATH "$HOME/.local/bin:$HOME/.cargo/bin:/usr/bin" \
+  --setenv CARGO_TARGET_DIR "$HOME/.cache/cargo-target/$(basename "$PWD")" \
+  --chdir "$PWD" "$@"

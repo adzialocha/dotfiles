@@ -1,0 +1,5 @@
+#!/bin/sh
+
+# applog - Send an app's output to the journal, read with 'journalctl -t <app>'
+
+exec systemd-cat -t "${DESKTOP_ENTRY_ID:-app}" "$@"

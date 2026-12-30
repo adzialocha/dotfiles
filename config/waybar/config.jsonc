@@ -1,0 +1,24 @@
+{
+  "position": "bottom",
+  "modules-right": ["network", "battery", "clock", "tray"],
+  "network": {
+    "interface": "wl*",
+    "format-wifi": "{signalStrength}% {ipaddr}",
+    "format-disconnected": "",
+    "tooltip": false
+  },
+  "battery": {
+    "states": {
+      "critical": 10,
+      "happy": 100
+    },
+    "format": "{capacity}% {time}",
+    "format-happy": "{capacity}%",
+    "format-time": "{H}:{m}",
+    "tooltip": false
+  },
+  "clock": {
+    "format": "{:%d.%m. %H:%M}",
+    "tooltip": false
+  }
+}
