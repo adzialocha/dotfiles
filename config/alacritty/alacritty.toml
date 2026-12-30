@@ -47,6 +47,9 @@ style = "Regular"
 x = 1
 y = 1
 
+[window]
+decorations = "None"
+
 [window.padding]
 x = 5
 y = 0
