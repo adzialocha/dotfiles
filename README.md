@@ -16,7 +16,6 @@ This repository organizes more fine-grained configurations for dedicated machine
 * [`fzf`](https://github.com/junegunn/fzf) General-purpose command-line fuzzy finder
 * [`niri`](https://github.com/niri-wm/niri) A scrollable-tiling Wayland compositor
 * [`neovim`](https://github.com/neovim/neovim) Vim text editor fork
-* [`packer`](https://github.com/wbthomason/packer.nvim) Plugin mananger for Neovim
 * [`rg`](https://github.com/BurntSushi/ripgrep) ripgrep is a line-oriented search tool that recursively searches the current directory for a regex pattern
 * [`fuzzel`](https://codeberg.org/dnkl/fuzzel) App launcher and fuzzy finder for Wayland, inspired by rofi and dmenu
 
