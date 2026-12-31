@@ -16,3 +16,7 @@ install: rainbow
 
 clean:
 	rm -f rainbow layer-shell.h viewporter.h protocols.c tmp.c
+
+restart: install
+	-pkill -x rainbow
+	niri msg action spawn -- $(HOME)/.local/bin/rainbow
