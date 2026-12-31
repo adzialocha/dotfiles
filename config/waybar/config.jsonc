@@ -1,5 +1,7 @@
 {
   "position": "bottom",
+  "reload_style_on_change": true,
+  "modules-left": ["niri/workspaces"],
   "modules-right": ["network", "battery", "clock", "tray"],
   "network": {
     "interface": "wl*",
@@ -20,5 +22,15 @@
   "clock": {
     "format": "{:%d.%m. %H:%M}",
     "tooltip": false
+  },
+  "niri/workspaces": {
+    "hide-empty": true,
+    "format": "{windows}",
+    "format-window-separator": "",
+    "window-rewrite-default": "",
+    "window-rewrite": {
+        "app_id<org.mozilla.firefox>": "",
+        "app_id<alacritty>": "󰧞"
+    }
   }
 }
