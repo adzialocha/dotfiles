@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# workspace-mode - Switch the current niri workspace to "focused" or "rainbow"
+
+case "$1" in
+  focused|rainbow) ;;
+  *) echo "usage: mode focused|rainbow" >&2; exit 1 ;;
+esac
+
+DIR="$HOME/.config/niri"
+
+niri msg action set-workspace-name mode
+niri msg action load-config-file --path "$DIR/$1.kdl"
+
+# Workaround for going back to the normal config: It frees the workspace name
+# and the workspace keeps its look.
+niri msg action load-config-file --path "$DIR/config.kdl"
