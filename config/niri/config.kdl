@@ -17,16 +17,18 @@ output "eDP-1" {
 }
 
 layout {
-  gaps 10
-  background-color "transparent"
-
-  border {
-    width 0
-  }
+  gaps 0
+  background-color "#0d0d0d"
 
   focus-ring {
+    off
+  }
+
+  border {
+    on
     width 2
-    active-color "rgba(255, 255, 255, 0.5)"
+    active-color "transparent"
+    inactive-color "transparent"
   }
 
   default-column-width {
@@ -46,11 +48,31 @@ layer-rule {
 
 window-rule {
   draw-border-with-background false
+}
+
+window-rule {
+  exclude app-id="^Alacritty$"
+  open-floating true
+  default-column-width { proportion 0.6; }
+  default-window-height { proportion 0.7; }
+}
+
+window-rule {
+  match is-floating=true
+
+  shadow {
+    on
+    spread 2
+    softness 10
+    offset x=2 y=2
+  }
+}
+
+window-rule {
   geometry-corner-radius 10
   clip-to-geometry true
 }
 
-prefer-no-csd
 screenshot-path "~/downloads/screenshot-%Y-%m-%dT%H:%M:%S.png"
 
 cursor {
@@ -81,6 +103,9 @@ binds {
   Mod+Shift+Q repeat=false { close-window; }
   Mod+Shift+Space { toggle-window-floating; }
   Mod+Tab { toggle-overview; }
+
+  // Workspace "Mode" toggle
+  Mod+M { spawn "~/.dotfiles/bin/workspace-mode"; }
 
   // Screenshot
   F12 { screenshot-screen; }

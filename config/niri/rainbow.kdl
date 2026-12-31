@@ -1,0 +1,20 @@
+include "config.kdl"
+
+workspace "mode" {
+  layout {
+    gaps 10
+    background-color "transparent"
+
+    border {
+      width 2
+      active-color "#000000"
+      inactive-color "#000000"
+    }
+
+    focus-ring {
+      off
+      width 2
+      active-color "rgba(255, 255, 255, 0.5)"
+    }
+  }
+}
