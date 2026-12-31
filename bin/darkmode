@@ -1,0 +1,10 @@
+#!/bin/sh
+
+# darkmode - Toggle between dark and light apps
+
+KEY="org.gnome.desktop.interface color-scheme"
+
+case "$(gsettings get $KEY)" in
+  *prefer-dark*) gsettings set $KEY prefer-light ;;
+  *) gsettings set $KEY prefer-dark ;;
+esac
