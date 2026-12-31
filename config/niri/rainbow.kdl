@@ -7,9 +7,9 @@ workspace "mode" {
 
     border {
       on
-      width 2
-      active-color "#000000"
-      inactive-color "#000000"
+      width 1
+      active-color "transparent"
+      inactive-color "transparent"
     }
 
     focus-ring {
