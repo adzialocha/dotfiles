@@ -15,11 +15,11 @@
 #include "viewporter.h"
 
 // Things to play with
-#define FPS 10
-#define SPEED 0.05f      // higher = faster morphing
-#define SCALE 1.6f       // higher = more, smaller colour areas
-#define BRIGHTNESS 0.42f // 0 = black, 1 = white
-#define COLOR 0.16f      // 0 = grey, higher = more vivid
+#define FPS 5
+#define SPEED 0.05f       // higher = faster morphing
+#define SCALE 3.0f        // higher = more, smaller colour areas
+#define BRIGHTNESS 0.32f  // 0 = black, 1 = white
+#define COLOR 0.08f       // 0 = grey, higher = more vivid
 
 // Rendered small, scaled up smoothly by the compositor
 #define W 160
