@@ -12,6 +12,7 @@
   "battery": {
     "states": {
       "critical": 10,
+      "good": 90,
       "happy": 100
     },
     "format": "{capacity}% {time}",
