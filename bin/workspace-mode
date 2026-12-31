@@ -1,17 +1,37 @@
 #!/bin/sh
 
-# workspace-mode - Switch the current niri workspace to "focused" or "rainbow"
-
-case "$1" in
-  focused|rainbow) ;;
-  *) echo "usage: mode focused|rainbow" >&2; exit 1 ;;
-esac
+# workspace-mode - Toggle the current niri workspace between "focused" or
+# "rainbow"
 
 DIR="$HOME/.config/niri"
+WINDOW="$(niri msg -j focused-window)"
+ID="$(echo "$WINDOW" | sed 's/^{"id":\([0-9]*\).*/\1/')"
 
+# Only the rainbow config in niri has a border, so windows without
+# one are in focused mode.
+case "$WINDOW" in
+  null|*'"window_offset_in_tile":[0.0,0.0]'*) MODE=rainbow ;;
+  *) MODE=focused ;;
+esac
+
+# Hide the steps below behind a short fade
+niri msg action do-screen-transition --delay-ms 600
+
+# Change mode
 niri msg action set-workspace-name mode
-niri msg action load-config-file --path "$DIR/$1.kdl"
+niri msg action load-config-file --path "$DIR/$MODE.kdl"
 
 # Workaround for going back to the normal config: It frees the workspace name
 # and the workspace keeps its look.
 niri msg action load-config-file --path "$DIR/config.kdl"
+
+# niri keeps the old scroll position, maximising for a moment aligns the
+# windows to the new gaps.
+[ "$WINDOW" = null ] && exit
+sleep 0.3
+niri msg action focus-tiling
+niri msg action focus-column-left
+niri msg action maximize-column
+sleep 0.1
+niri msg action maximize-column
+niri msg action focus-window --id "$ID"

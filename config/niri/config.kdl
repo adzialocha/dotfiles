@@ -17,7 +17,7 @@ output "eDP-1" {
 }
 
 layout {
-  gaps 0
+  gaps 4
   background-color "#0d0d0d"
 
   focus-ring {
@@ -25,10 +25,7 @@ layout {
   }
 
   border {
-    on
-    width 2
-    active-color "transparent"
-    inactive-color "transparent"
+    off
   }
 
   default-column-width {
