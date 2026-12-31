@@ -8,6 +8,10 @@ else
   set -gx EDITOR nvim
 end
 
+if not set -q SSH_CONNECTION
+  set -gx SSH_AUTH_SOCK $XDG_RUNTIME_DIR/ssh-agent.socket
+end
+
 set -gx FZF_DEFAULT_COMMAND "fd --type f --follow"
 set -gx FZF_PREVIEW_COMMAND "cat {}"
 set -gx FZF_DEFAULT_OPTS "
