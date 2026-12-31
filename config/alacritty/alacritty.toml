@@ -51,8 +51,8 @@ y = 1
 decorations = "None"
 
 [window.padding]
-x = 5
-y = 0
+x = 10
+y = 10
 
 [selection]
 save_to_clipboard = true
