@@ -47,10 +47,11 @@ if status is-interactive
   alias gcm  'git checkout (git_main_branch)'
   alias gco  "git checkout"
   alias gd   "git diff"
-  alias ggg  "git add --all && git commit -m '.'"
   alias ggf  'git push --force origin (git_current_branch)'
+  alias ggg  "git add --all && git commit -m '.'"
   alias ggl  'git pull origin (git_current_branch)'
   alias ggp  'git push origin (git_current_branch)'
+  alias gl   "git pull"
   alias glog "git log --oneline --decorate --graph"
   alias gst  "git status"
   alias l    "ls -lah --group-directories-first"
