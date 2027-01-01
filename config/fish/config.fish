@@ -51,7 +51,7 @@ if status is-interactive
   alias gcm  'git checkout (git_main_branch)'
   alias gco  "git checkout"
   alias gd   "git diff"
-  alias ggf  'git push --force origin (git_current_branch)'
+  alias ggf  'git push --force-with-lease origin (git_current_branch)'
   alias ggg  "git add --all && git commit -m '.'"
   alias ggl  'git pull origin (git_current_branch)'
   alias ggp  'git push origin (git_current_branch)'
