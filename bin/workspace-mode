@@ -10,7 +10,7 @@ ID="$(echo "$WINDOW" | sed 's/^{"id":\([0-9]*\).*/\1/')"
 # Only the rainbow config in niri has a border, so windows without
 # one are in focused mode.
 case "$WINDOW" in
-  null|*'"window_offset_in_tile":[0.0,0.0]'*) MODE=rainbow ;;
+  *'"window_offset_in_tile":[0.0,0.0]'*) MODE=rainbow ;;
   *) MODE=focused ;;
 esac
 
