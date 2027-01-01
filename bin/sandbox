@@ -28,4 +28,5 @@ exec bwrap \
   --setenv TERM "$TERM" \
   --setenv PATH "$HOME/.local/bin:$HOME/.cargo/bin:/usr/bin" \
   --setenv CARGO_TARGET_DIR "$HOME/.cache/cargo-target/$(basename "$PWD")" \
+  --ro-bind-try "$HOME/.cargo/config.toml" "$HOME/.cargo/config.toml" \
   --chdir "$PWD" "$@"
