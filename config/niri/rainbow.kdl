@@ -2,20 +2,5 @@ include "config.kdl"
 
 workspace "mode" {
   layout {
-    gaps 10
-    background-color "transparent"
-
-    border {
-      on
-      width 1
-      active-color "transparent"
-      inactive-color "transparent"
-    }
-
-    focus-ring {
-      off
-      width 2
-      active-color "rgba(255, 255, 255, 0.5)"
-    }
   }
 }

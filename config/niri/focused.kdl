@@ -2,5 +2,11 @@ include "config.kdl"
 
 workspace "mode" {
   layout {
+    gaps 4
+    background-color "#0d0d0d"
+
+    border {
+      off
+    }
   }
 }

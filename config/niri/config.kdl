@@ -17,15 +17,18 @@ output "eDP-1" {
 }
 
 layout {
-  gaps 4
-  background-color "#0d0d0d"
+  gaps 10
+  background-color "transparent"
 
   focus-ring {
     off
   }
 
   border {
-    off
+    on
+    width 1
+    active-color "transparent"
+    inactive-color "transparent"
   }
 
   default-column-width {
@@ -45,13 +48,6 @@ layer-rule {
 
 window-rule {
   draw-border-with-background false
-}
-
-window-rule {
-  exclude app-id="^Alacritty$"
-  open-floating true
-  default-column-width { proportion 0.6; }
-  default-window-height { proportion 0.7; }
 }
 
 window-rule {
@@ -152,5 +148,5 @@ binds {
   Mod+Shift+0 { move-window-to-workspace 10; }
 
   // Lock screen
-  Mod+Escape { spawn "swaylock"; }
+  Mod+Shift+Escape { spawn "swaylock"; }
 }
