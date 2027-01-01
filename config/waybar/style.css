@@ -10,7 +10,7 @@
 
 #waybar {
   background: transparent;
-  color: #fff;
+  color: #d3d0c8;
 }
 
 #workspaces button.niri-workspace,
@@ -36,27 +36,30 @@
 }
 
 #workspaces button {
-  color: #666;
+  color: #6c6c6c;
+  transition: 0;
 }
 
-#workspaces button.urgent,
-#workspaces button.focused,
-#workspaces button.active {
-  color: #d3c0c8;
+#workspaces .niri-taskbar-btn {
+  min-width: 12px;
+  min-height: 12px;
+  margin: 6px 2px;
+  border: 2px solid;
+  border-radius: 50%;
+  transition: 0;
 }
 
-#workspaces button.niri-workspace {
-  margin-left: 2px;
-  margin-right: 2px;
+#workspaces button.active .niri-taskbar-btn {
+  /* color: #d3d0c8; */
 }
 
-#workspaces button.niri-workspace:hover {
-  background-color: #fff;
-  border-color: #fff;
-  color: #000;
+#workspaces .niri-taskbar-btn.focused {
+  /* background-color: #d3d0c8; */
+  color: #d3d0c8;
 }
 
-#workspaces button label {
-  font-family: "Symbols Nerd Font Mono";
-  font-size: 16px;
+#workspaces .niri-taskbar-btn image,
+#workspaces .niri-taskbar-btn label {
+  font-size: 0;
+  opacity: 0;
 }

@@ -26,12 +26,9 @@
   },
   "niri/workspaces": {
     "hide-empty": true,
-    "format": "{windows}",
-    "format-window-separator": "",
-    "window-rewrite-default": "",
-    "window-rewrite": {
-        "app_id<org.mozilla.firefox>": "",
-        "app_id<alacritty>": "󰧞"
+    "workspace-taskbar": {
+      "enable": true,
+      "icon-size": 1
     }
   }
 }
