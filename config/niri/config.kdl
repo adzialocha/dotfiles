@@ -51,7 +51,13 @@ window-rule {
 }
 
 window-rule {
-  match is-floating=true
+  match app-id="^Alacritty$"
+  geometry-corner-radius 10
+  clip-to-geometry true
+}
+
+window-rule {
+  match app-id="^Alacritty$" is-floating=true
 
   shadow {
     on
@@ -59,11 +65,6 @@ window-rule {
     softness 10
     offset x=2 y=2
   }
-}
-
-window-rule {
-  geometry-corner-radius 10
-  clip-to-geometry true
 }
 
 screenshot-path "~/downloads/screenshot-%Y-%m-%dT%H:%M:%S.png"
