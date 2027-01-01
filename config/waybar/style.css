@@ -40,6 +40,10 @@
   transition: 0;
 }
 
+#workspaces button.empty {
+  background: transparent;
+}
+
 #workspaces .niri-taskbar-btn {
   min-width: 12px;
   min-height: 12px;
@@ -50,12 +54,11 @@
 }
 
 #workspaces button.active .niri-taskbar-btn {
-  /* color: #d3d0c8; */
+  color: #6699cc;
 }
 
 #workspaces .niri-taskbar-btn.focused {
-  /* background-color: #d3d0c8; */
-  color: #d3d0c8;
+  background-color: #6699cc;
 }
 
 #workspaces .niri-taskbar-btn image,
