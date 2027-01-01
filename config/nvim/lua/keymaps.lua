@@ -7,9 +7,7 @@ vim.keymap.set('c', '<C-d>', '<Delete>')
 vim.keymap.set('c', '<C-b>', '<S-Left>')
 vim.keymap.set('c', '<C-f>', '<S-Right>')
 
--- Window movement shortcuts
-vim.keymap.set('', '<C-j>', '<C-W>j', { noremap = false })
-vim.keymap.set('', '<C-k>', '<C-W>k', { noremap = false })
+-- Window movement shortcuts (horizontal)
 vim.keymap.set('', '<C-h>', '<C-W>h', { noremap = false })
 vim.keymap.set('', '<C-l>', '<C-W>l', { noremap = false })
 
